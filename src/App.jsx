@@ -1,9 +1,10 @@
 import React from 'react'
+import Login from './pages/Home/Login/Login'
 
 const App = () => {
   return (
     <div>
-      app
+      <Login />
     </div>
   )
 }
