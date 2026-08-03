@@ -1,10 +1,12 @@
 import React from 'react'
-import Login from './pages/Home/Login/Login'
+import Login from './features/auth/ui/pages/Login/Login'
+import GoalSetup from './features/roadmap/ui/pages/GoalSetup'
 
 const App = () => {
   return (
     <div>
-      <Login />
+      {/* <Login /> */}
+      <GoalSetup />
     </div>
   )
 }
